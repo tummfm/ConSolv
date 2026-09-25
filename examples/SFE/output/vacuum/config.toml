@@ -1,0 +1,49 @@
+seed = 11
+output_root = "examples/SFE/output"
+second_stage_training = true
+
+[model]
+r_cutoff = 0.5
+edge_multiplier = 1.15
+type = "MACE"
+
+[model.model_kwargs]
+hidden_irreps = "64x0e + 32x1o"
+embed_dim = 64
+max_ell = 3
+num_interactions = 2
+correlation = 3
+
+[optimizer]
+init_lr = 0.00025
+lr_decay = 1.0
+epochs = 50
+batch = 256
+cache = 50
+power = 2
+weight_decay = 0.0001
+type = "ADAM"
+
+[optimizer.optimizer_kwargs]
+b1 = 0.9
+b2 = 0.99
+eps = 1e-08
+
+[dataset]
+root = "/gpfs/scratch/ehpc542/linying/tum064120/Datasets"
+source = "spice_mace_off"
+subsets = [
+    "DES370K Dimers",
+    "PubChem",
+    "Dipeptides",
+    "water",
+    "DES370K Monomers",
+    "QMugs",
+    "Solvated Amino Acids",
+    "Tripeptide",
+    "Tripeptide",
+]
+
+[gammas]
+U = 1.0
+F = 0.01

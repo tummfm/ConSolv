@@ -1,0 +1,3 @@
+[submodule "dataset/solvatum"]
+	path = dataset/solvatum
+	url = git@github.com:hille721/solvatum.git

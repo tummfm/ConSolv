@@ -1,0 +1,46 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Local environments and build products
+.venv/
+venv/
+env/
+build/
+dist/
+*.egg-info/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+*~
+
+# Logs and runtime artifacts
+*.log
+*.out
+*.err
+core
+core.*
+
+# Generated SFE runs. Keep the published vacuum and solvent model directories.
+examples/SFE/output/*/
+!examples/SFE/output/vacuum/
+!examples/SFE/output/solvent/
+
+# Trainer snapshots are not required for inference and can be very large.
+examples/SFE/output/vacuum/trainer.pkl
+examples/SFE/output/solvent/trainer.pkl
+
+# Generated checkpoints and evaluation trajectories/results.
+examples/SFE/output/*/checkpoints/
+examples/SFE/output/*/evaluations/
+examples/SFE/train/output/
+examples/SFE/evaluation/output/
+examples/SFE/evaluation/conf/

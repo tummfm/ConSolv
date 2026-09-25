@@ -1,0 +1,29 @@
+name: supramol
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11.14
+  - conda-pack=0.8.1
+  - ipykernel=7.1.0
+  - openbabel=3.1.1
+  - pip=25.3
+  - pip:
+      - "jax[cuda12]==0.4.31"
+      - ase==3.27.0
+      - lmdb==2.3.0
+      - mdtraj==1.11.0
+      - mlflow==3.8.1
+      - numpy==1.26.4
+      - openpyxl==3.1.5
+      - pymbar==4.0.3
+      - rdkit==2025.9.3
+      - scipy==1.12.0
+      - seaborn==0.13.2
+      - tomli==2.3.0
+      - tomli-w==1.2.0
+      - tqdm==4.67.3
+      - -e ./external/chemtrain --config-settings editable_mode=compat
+      - -e ./external/chemutils --config-settings editable_mode=compat
+
+# conda env create -f environment.yml
